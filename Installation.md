@@ -8,4 +8,4 @@ Nach der erfolgreichen Aktivierung des Plugins ist die Verbindungsübersicht üb
 
 ---
 
-Weiter zu: 
+Weiter zu: [[Funktionen|Funktionen]]
