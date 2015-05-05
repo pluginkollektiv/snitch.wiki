@@ -1,4 +1,4 @@
-Willkommen im **Wiki von Snitch** – der Software-Firewall für ausgehende Verbindungen in WordPress.
+Willkommen im **Wiki von Snitch** – der einsteigerfreundlichen Software-Firewall für ausgehende Verbindungen in WordPress.
 
 ...
 
