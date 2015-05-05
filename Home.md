@@ -4,7 +4,6 @@ Willkommen im **Wiki von Snitch** – der einsteigerfreundlichen Software-Firewa
 
 Das Wiki hat die Aufgabe, Plugin-Nutzer bei der Installation, Einrichtung und Erweiterung des Plugins zu unterstützen.
 
-
 * [[Installation|Installation]]
 * [[Funktionen|Funktionen]]
 * [[Hinweise|Hinweise]]
