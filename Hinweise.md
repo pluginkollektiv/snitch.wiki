@@ -1,6 +1,6 @@
-* _Snitch_ überwacht ausschließlich den Datenverkehr, der über [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) abgewickelt wird.
-* Blockierung einzelner Domains und/oder Dateien kann die Funktionsweise der betroffenen WordPress-Anwendungen beeinträchtigen.
-* Nur Blog-Administratoren verfügen über die Berechtigung, die Verbindungsübersicht aufzurufen.
+* _Snitch_ überwacht nur den Datenverkehr, der über [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) abgewickelt wird. Anderweitige Verbindungsversuche werden ignoriert.
+* Blockierung einzelner Domains und/oder Dateien in _Snitch_ kann die Funktionsweise der betroffenen WordPress-Anwendungen beeinträchtigen.
+* Ausschließlich Blog-Administratoren verfügen über die Berechtigung, die _Snitch_-Verbindungsübersicht aufzurufen.
 
 ---
 
