@@ -1,4 +1,4 @@
-### Warum erzeugt Snitch sehr viele Datenbank-Einträge?
+### Snitch erzeugt sehr viele Datenbank-Einträge
 
 _Snitch_ wurde konzipiert, um jede ausgehende Verbindung in WordPress zu protokollieren. Läuft die Datenbank schnell voll, da sollte man sich als Blog-Betreiber fragen: Warum eigentlich? Warum kommuniziert mein WordPress samt Plugins so oft nach Außen, dass die Datenbanktabelle voll läuft? Geht denn wirklich alles mit rechten Dingen zu und muss diese Kommunikation wirklich sein?
 
@@ -12,7 +12,7 @@ DELETE FROM `wp_posts` WHERE `post_type` = 'snitch'
 ```
 
 
-### Tabelle mit Snitch-Einträgen wird kaputt dargestellt - warum?
+### Tabelle mit Snitch-Einträgen ist kaputt dargestellt
 
 Das liegt an der Tatsache, dass andere WordPress-Erweiterungen ihre Stylesheets fälschlicherweise auf jeder Seite des Administrationsbereiches einbinden. Diese Einbindung auf “fremden” Seiten ruiniert die Darstellung „benachbarter“ Plugins. In solchen Fällen lohnt sich, Plugins zwecks Fehlersuche nach und nach zu deaktivieren.
 
@@ -42,7 +42,7 @@ _Snitch_ legt seine Einträge standarisiert als [WordPress Custom Post Types](ht
 Und so passiert es schnell, dass Google plötzlich auf _Snitch_-Einträge (als Blogseiten) stößt, die für den öffentlichen Zugang gar nicht vorgesehen sind. Zum Beispiel weil _Snitch_-Einträge in der Sitemap-XML des Blogs auftauchen, da ein Sitemap-XML Plugin der Meinung ist, auch private Einträge dahin stecken und für die Indexierung freigeben zu müssen. Da hilft auch keine Sperrung in `robots.txt`, da die Datei `robots.txt` die Indexierung der Seiten nicht verhindert.
 
 
-### Auto-Nachrichten an Social Media Dienste spielen verrückt?
+### Automatische Shares spielen verrückt
 
 Dass bei jedem neuen _Snitch_-Eintrag automatisch eine Nachricht an Facebook und/oder Twitter rausgeht, liegt eindeutig nicht an _Snitch_. Vielmehr ist die Ursache im eingesetzten Auto-Tweet-Facebook-Plugin zu suchen, welches fehlerhaft bei jedem – auch nicht öffentlichen – [WordPress Custom Post Type](https://codex.wordpress.org/Post_Types) einen automatischen Event auslöst. Und das ist falsch. Der Einsatz solcher Plugins sollte überdacht werden.
 
