@@ -51,4 +51,4 @@ Das Firewall-Plugin verfügt über eine automatische Bereinigung des Datenbestan
 
 ---
 
-Weiter zu: [[Hinweise|Hinweise]]
+Weiter zu: [[Hooks|Hooks]]
