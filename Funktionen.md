@@ -42,6 +42,13 @@ Nach dem Klick auf einen der Links befördert _Snitch_ die Domain bzw. Datei in 
 
 Bereits abgewiesene oder erst zum Blockieren markierte Verbindungen in Orange-gefärbten Spalten lassen ihre Aktion invertieren, sprich die Regel aus der Blacklist wieder entfernen. Die Ausführung dieser Aktion findet ebenfalls über einblendbare Links statt. Nach dem Klick wechselt sich die Spaltenmarkierung auf Grün und bedeutet: Verbindungsmuster vom Regelwerk nicht länger erfasst.
 
+
+### Löschen der Verbindungen
+
+_Snitch_-Einträge können via Plugin-Schaltfläche _Protokoll leeren_ gefahrlos löschen. Dieser Vorgang hat keinerlei Beeinträchtigungen auf die Funktionsweise des Plugins: Angelegte *Snitch*-Regel zu blockierten Inhalten (Domains bzw. Dateien) bleiben weiterhin bestehen und sind aktiv.
+
+Das Firewall-Plugin verfügt über eine automatische Bereinigung des Datenbestandes, sodass maximal 200 Einträge aufbewahrt werden. Auf diese Weise soll die Datenbank geschont werden. Mithilfe des Filters snitch_cleanup_items kann die Länge des Protokolls benutzerdefiniert justiert werden.
+
 ---
 
 Weiter zu: [[Hinweise|Hinweise]]
