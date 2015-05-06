@@ -1,4 +1,7 @@
-Jede über die WordPress-Schnittstelle hergestellte Verbindung nach „Außen“ sammelt _Snitch_ in Form einer Tabelle, welche WordPress-Administratoren zugänglich ist. Die Eigenschaften protokollierter Verbindungen teilt das Plugin in sortierbare Spalten auf. Vorhandene Spalten im Detail:
+Jede über die WordPress-Schnittstelle hergestellte Verbindung nach „Außen“ sammelt _Snitch_ in Form einer Tabelle, welche WordPress-Administratoren zugänglich ist. Die Eigenschaften protokollierter Verbindungen teilt das Plugin in sortierbare Spalten auf.
+
+
+### Spalten mit Verbindungsdaten
 
 
 * **Ziel-URL**  
@@ -23,6 +26,8 @@ Zeitpunkt der Protokollierung.
 Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_ diese Werte zwischen und stellt sie per Klick auf die Schaltfläche dar.
 
 
+### Blockieren der Verbindungen
+
 Spalten _Ziel-URL_ und _Herkunftsdatei_ verfügen jeweils über einen Mouseover-Link zum Blockieren der zukünftigen Verbindungen nach Muster:
 
 * _Zugriffe auf diese Domain blockieren_  
@@ -31,6 +36,9 @@ Blockiert alle Verbindungen zu ausgewählter Domain
 Blockiert alle Verbindungen aus der Datei
 
 Nach dem Klick auf einen der Links befördert _Snitch_ die Domain bzw. Datei in die interne Blacklist und wendet die aktualisierte Regel bei der nächsten Kommunikation an. Übrigens markiert _Snitch_ alle Verbindungen innerhalb der Liste in Orange, wenn sie den Regeln der Blacklist entsprechen. Blockierte Verbindungen bekommen einen leicht roten Hintergrund zugewiesen.
+
+
+### Freigabe der Verbindungen
 
 Bereits abgewiesene oder erst zum Blockieren markierte Verbindungen in Orange-gefärbten Spalten lassen ihre Aktion invertieren, sprich die Regel aus der Blacklist wieder entfernen. Die Ausführung dieser Aktion findet ebenfalls über einblendbare Links statt. Nach dem Klick wechselt sich die Spaltenmarkierung auf Grün und bedeutet: Verbindungsmuster vom Regelwerk nicht länger erfasst.
 
