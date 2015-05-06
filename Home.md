@@ -6,6 +6,7 @@ Das Wiki hat die Aufgabe, Plugin-Nutzer bei der Installation, Einrichtung und Er
 
 * [[Installation|Installation]]
 * [[Funktionen|Funktionen]]
+* [[Hooks|Hooks]]
 * [[Hinweise|Hinweise]]
 * [[Häufige Fragen|Häufige-Fragen]]
 * [[Unterstützung|Unterstützung]]
