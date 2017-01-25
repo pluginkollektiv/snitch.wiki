@@ -6,6 +6,13 @@ Nach der erfolgreichen Aktivierung des Plugins ist die Verbindungsübersicht üb
 
 *Snitch* verfügt über keine Einstellungsoptionen.
 
----
+***
 
-Weiter zu: [[Funktionen|Funktionen]]
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Hooks|de Hooks]]
+* [[Installation|de Installation]]
+* [[Hinweise|de Hinweise]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Unterstützung|de Unterstützung]]
+* [[Versionsverlauf|de Versionsverlauf]]
