@@ -1,6 +1,6 @@
 Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
-Das vollständige Änderungsprotokoll wird [hier](https://github.com/pluginkollektiv/statify/blob/master/CHANGELOG.md) bereitgestellt.
+Das vollständige Änderungsprotokoll wird [hier](https://github.com/pluginkollektiv/snitch/blob/master/CHANGELOG.md) bereitgestellt.
 
 ***
 
