@@ -1,5 +1,6 @@
-### Snitch erzeugt sehr viele Datenbank-Einträge
+Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
 
+### Snitch erzeugt sehr viele Datenbank-Einträge
 _Snitch_ wurde konzipiert, um jede ausgehende Verbindung in WordPress zu protokollieren. Läuft die Datenbank schnell voll, sollte man sich als Blog-Betreiber fragen: Warum eigentlich? Warum kommuniziert mein WordPress samt Plugins so oft nach Außen, dass die Datenbanktabelle voll läuft? Geht denn wirklich alles mit rechten Dingen zu und muss diese Kommunikation wirklich sein?
 
 Zur Erinnerung: _Snitch_ soll helfen, die WordPress-Performance zu erhöhen, indem Verbindungen als Flaschenhälse erkannt und aufgezeigt werden. Die Aufgabe des Blog-Administrators ist es, die Quelle der Ursache (Plugin, Theme, etc.) zu eliminieren.
