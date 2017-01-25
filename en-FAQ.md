@@ -1,5 +1,9 @@
 Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
 
+The online manual didn't answer all the questions? Perhaps the following answers to the frequently asked questions could help.
+
+***
+
 ### Snitch creates a lot of database entries
 _Snitch_ is designed to log any outgoing connection in WordPress. If the database fills fast, you should ask yourself as a blog operator: Why actually? Why does my WordPress and plugins communicate so often to the outside that the database table fills? Does everything go the right way and must this communication really be?
 
@@ -13,8 +17,12 @@ DELETE FROM `wp_postmeta` WHERE `post_id` IN ( SELECT `ID` FROM `wp_posts` WHERE
 DELETE FROM `wp_posts` WHERE `post_type` = 'snitch'
 ```
 
+***
+
 ### Are connections monitored in the front end?
 _Snitch_ schreibt jede Verbindung mit, die den Blog über [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) (interne WordPress-Schnittstelle für Datenkommunikation) verlässt. Das betrifft sowohl Back-End wie Front-End einer WordPress-Installation.
+
+***
 
 ### Why does Snitch list WordPress cronjobs?
 Interne Cronjob-Aufträge ruft WordPress via [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) auf – genau diese Schnittstelle überwacht _Snitch_ und zeichnet entsprechend auch Cronjob-Zugriffe auf.
@@ -27,10 +35,14 @@ Der nachfolgende Code-Snippet in der WordPress-Konfigurationsdatei `wp-config.ph
 define('SNITCH_IGNORE_INTERNAL_REQUESTS', true);
 ```
 
+***
+
 ### Why are Snitch entries indexed by Google? 
 _Snitch_ legt seine Einträge standarisiert als [WordPress Custom Post Types](https://codex.wordpress.org/Post_Types) an. Wichtiger Schritt dabei: Durch ein WordPress-Attribut markiert Snitch alle Protokolleinträge als privat, also nicht öffentlich. Soweit würde die Ideologie mit privaten, nicht zugänglichen Einträgen auch klappen, wenn da nicht WordPress-Plugins wären, die alle – also auch private – Custom Post Types in die Welt tragen und Suchmaschinen kommunizieren würden. Mit für den Blogger fatalen Folgen.
 
 Und so passiert es schnell, dass Google plötzlich auf _Snitch_-Einträge (als Blogseiten) stößt, die für den öffentlichen Zugang gar nicht vorgesehen sind. Zum Beispiel weil _Snitch_-Einträge in der Sitemap-XML des Blogs auftauchen, da ein Sitemap-XML Plugin der Meinung ist, auch private Einträge dahin stecken und für die Indexierung freigeben zu müssen. Da hilft auch keine Sperrung in `robots.txt`, da die Datei `robots.txt` die Indexierung der Seiten nicht verhindert.
+
+***
 
 ### Automatic Shares go crazily
 Dass bei jedem neuen _Snitch_-Eintrag automatisch eine Nachricht an Facebook und/oder Twitter rausgeht, liegt eindeutig nicht an _Snitch_. Vielmehr ist die Ursache im eingesetzten Auto-Tweet-Facebook-Plugin zu suchen, welches fehlerhaft bei jedem – auch nicht öffentlichen – [WordPress Custom Post Type](https://codex.wordpress.org/Post_Types) einen automatischen Event auslöst. Und das ist falsch. Der Einsatz solcher Plugins sollte überdacht werden.
