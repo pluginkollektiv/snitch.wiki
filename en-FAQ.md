@@ -20,7 +20,7 @@ DELETE FROM `wp_posts` WHERE `post_type` = 'snitch'
 ***
 
 ### Are connections monitored in the front end?
-_Snitch_ schreibt jede Verbindung mit, die den Blog über [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) (interne WordPress-Schnittstelle für Datenkommunikation) verlässt. Das betrifft sowohl Back-End wie Front-End einer WordPress-Installation.
+_Snitch_ writes down any connection that leaves the blog via [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) (internal WordPress interface for data communication). This affects both the back-end and the front-end of a WordPress installation.
 
 ***
 
