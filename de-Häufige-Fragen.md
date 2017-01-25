@@ -28,7 +28,7 @@ Interne Cronjob-Aufträge ruft WordPress via [WordPress HTTP API](http://codex.w
 
 Werden Cronjobs zu oft gelistet, stimmt möglicherweise etwas nicht. Es empfiehlt sich daher, die Liste mit geplanten Cronjob-Aufträgen zu kontrollieren.
 
-Der nachfolgende Code-Snippet in der WordPress-Konfigurationsdatei `wp-config.php` schaltet die Protokollierung der internen WordPress-Anfragen ab:
+Der nachfolgende Code-Snippet in der WordPress-Konfigurationsdatei `wp-config.php` schaltet die Protokollierung der internen WordPress-Anfragen aus:
 
 ```php
 define('SNITCH_IGNORE_INTERNAL_REQUESTS', true);
