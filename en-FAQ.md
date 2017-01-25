@@ -48,7 +48,6 @@ And so it quickly happens that Google suddenly hits _Snitch_ entries (as blog pa
 ### Automatic Shares go crazily
 The fact that every new _Snitch_ entry automatically sends a message to Facebook and/or Twitter, is clearly not due to _Snitch_. Rather, the cause is to be found in the inserted Auto-Tweet-Facebook-Plugin, which faulty triggers an automatic event at every - also non-public - [WordPress Custom Post Type](https://codex.wordpress.org/Post_Types). And that's wrong. The usage of such Plugins should be reconsidered.
 
-
 ***
 
 # Jumping marks
