@@ -39,9 +39,9 @@ define('SNITCH_IGNORE_INTERNAL_REQUESTS', true);
 ***
 
 ### Why are Snitch entries indexed by Google? 
-_Snitch_ legt seine Einträge standarisiert als [WordPress Custom Post Types](https://codex.wordpress.org/Post_Types) an. Wichtiger Schritt dabei: Durch ein WordPress-Attribut markiert Snitch alle Protokolleinträge als privat, also nicht öffentlich. Soweit würde die Ideologie mit privaten, nicht zugänglichen Einträgen auch klappen, wenn da nicht WordPress-Plugins wären, die alle – also auch private – Custom Post Types in die Welt tragen und Suchmaschinen kommunizieren würden. Mit für den Blogger fatalen Folgen.
+_Snitch_ stores its entries as [WordPress Custom Post Types](https://codex.wordpress.org/Post_Types). Important step: By a WordPress attribute Snitch marks all log entries as private, therefore not public. So far, the ideology with private and inaccessible entries would work if there were not WordPress plugins that would carry all - including private - Custom Post Types into the world and communicate with search engines. With fatal consequences for the blogger.
 
-Und so passiert es schnell, dass Google plötzlich auf _Snitch_-Einträge (als Blogseiten) stößt, die für den öffentlichen Zugang gar nicht vorgesehen sind. Zum Beispiel weil _Snitch_-Einträge in der Sitemap-XML des Blogs auftauchen, da ein Sitemap-XML Plugin der Meinung ist, auch private Einträge dahin stecken und für die Indexierung freigeben zu müssen. Da hilft auch keine Sperrung in `robots.txt`, da die Datei `robots.txt` die Indexierung der Seiten nicht verhindert.
+And so it quickly happens that Google suddenly hits _Snitch_ entries (as blog pages) which are not intended for public access. For example, because _Snitch_ entries appear in the sitemap XML of the blog, as a sitemap XML plugin is of the opinion that it is also necessary to add private entries and to have them released for indexing. There is also no help to block via `robots.txt` because the` robots.txt` file does not prevent the indexing of the pages.
 
 ***
 
