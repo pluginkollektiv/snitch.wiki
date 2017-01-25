@@ -1,3 +1,5 @@
+Language: [[en|en Functions]], [[de|de Funktionen]]
+
 Jede über die WordPress-Schnittstelle hergestellte Verbindung nach „Außen“ sammelt _Snitch_ in Form einer Tabelle, welche WordPress-Administratoren zugänglich ist. Die Eigenschaften protokollierter Verbindungen teilt das Plugin in sortierbare Spalten auf.
 
 ### Spalten mit Verbindungsdaten
