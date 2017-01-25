@@ -6,6 +6,13 @@ Lust die Weiterentwicklung von _Snitch_ voranzutreiben?
 
 Danke!
 
----
+***
 
-Zurück zu: [[Wiki Home|Home]]
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Hooks|de Hooks]]
+* [[Installation|de Installation]]
+* [[Hinweise|de Hinweise]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Unterstützung|de Unterstützung]]
+* [[Versionsverlauf|de Versionsverlauf]]
