@@ -25,11 +25,12 @@ _Snitch_ writes down any connection that leaves the blog via [WordPress HTTP API
 ***
 
 ### Why does Snitch list WordPress cronjobs?
-Interne Cronjob-Aufträge ruft WordPress via [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) auf – genau diese Schnittstelle überwacht _Snitch_ und zeichnet entsprechend auch Cronjob-Zugriffe auf.
+WordPress calls internal Cronjobs via [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) - exactly this interface is monitored by _Snitch_ and also records Cronjob accesses accordingly.
 
-Werden Cronjobs zu oft gelistet, stimmt möglicherweise etwas nicht. Es empfiehlt sich daher, die Liste mit geplanten Cronjob-Aufträgen zu kontrollieren.
+If cronjobs are listed too often, something possibly isn't correct. Therefore, it is recommend to check the list of scheduled cronjob jobs.
 
-Der nachfolgende Code-Snippet in der WordPress-Konfigurationsdatei `wp-config.php` schaltet die Protokollierung der internen WordPress-Anfragen ab:
+The following code snippet in the WordPress configuration file `wp-config.php` switches off the logging of the internal WordPress queries:
+
 
 ```php
 define('SNITCH_IGNORE_INTERNAL_REQUESTS', true);
