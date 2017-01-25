@@ -1,11 +1,12 @@
 Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
 
 ### Snitch creates a lot of database entries
-_Snitch_ wurde konzipiert, um jede ausgehende Verbindung in WordPress zu protokollieren. Läuft die Datenbank schnell voll, sollte man sich als Blog-Betreiber fragen: Warum eigentlich? Warum kommuniziert mein WordPress samt Plugins so oft nach Außen, dass die Datenbanktabelle voll läuft? Geht denn wirklich alles mit rechten Dingen zu und muss diese Kommunikation wirklich sein?
+_Snitch_ is designed to log any outgoing connection in WordPress. If the database fills fast, you should ask yourself as a blog operator: Why actually? Why does my WordPress and plugins communicate so often to the outside that the database table fills? Does everything go the right way and must this communication really be?
 
-Zur Erinnerung: _Snitch_ soll helfen, die WordPress-Performance zu erhöhen, indem Verbindungen als Flaschenhälse erkannt und aufgezeigt werden. Die Aufgabe des Blog-Administrators ist es, die Quelle der Ursache (Plugin, Theme, etc.) zu eliminieren.
+As a reminder: _Snitch_ is designed to help you improve your WordPress performance by detecting and displaying connections as bottleneck. The task for the blog administrator is to eliminate the source of the cause (plugin, theme, etc.).
 
-_Snitch_ sorgt automatisch dafür, dass in der Datenbank nicht mehr als 200 Einträge aufbewahrt werden. Sollte es dennoch notwendig sein, _Snitch_-Einträge aus der Datenbank händisch zu entfernen, helfen zwei smarte Datenbank-Befehle:
+_Snitch_ automatically ensures that there are not more than 200 entries are kept in the database. If it is nevertheless necessary to remove _Snitch_ entries from the database manually, two smart database commands could help:
+
 
 ```sql
 DELETE FROM `wp_postmeta` WHERE `post_id` IN ( SELECT `ID` FROM `wp_posts` WHERE `post_type` = 'snitch' )
