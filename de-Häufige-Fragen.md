@@ -12,9 +12,6 @@ DELETE FROM `wp_postmeta` WHERE `post_id` IN ( SELECT `ID` FROM `wp_posts` WHERE
 DELETE FROM `wp_posts` WHERE `post_type` = 'snitch'
 ```
 
-### Tabelle mit Snitch-Einträgen ist fehlerhaft dargestellt
-Das liegt an der Tatsache, dass andere WordPress-Erweiterungen ihre Stylesheets fälschlicherweise auf jeder Seite des Administrationsbereiches einbinden. Diese Einbindung auf „fremden“ Seiten ruiniert die Darstellung „benachbarter“ Plugins. In solchen Fällen lohnt sich, Plugins zwecks Fehlersuche nach und nach zu deaktivieren.
-
 ### Werden Verbindungen im Front-End überwacht?
 _Snitch_ schreibt jede Verbindung mit, die den Blog über [WordPress HTTP API](http://codex.wordpress.org/HTTP_API) (interne WordPress-Schnittstelle für Datenkommunikation) verlässt. Das betrifft sowohl Back-End wie Front-End einer WordPress-Installation.
 
