@@ -1,3 +1,5 @@
+Language: [[en|en Installation]], [[de|de Installation]]
+
 *Snitch* kann jederzeit im offiziellen WordPress-Pluginverzeichnis heruntergeladen werden: [Download](https://de.wordpress.org/plugins/snitch/)
 
 Alternativ erfolgt die Installation direkt in WordPress im Administrationsbereich "Plugins" → "Plugins hinzufügen": Nach *Snitch* suchen, auswählen, installieren.
