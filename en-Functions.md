@@ -40,7 +40,7 @@ Bereits abgewiesene oder erst zum Blockieren markierte Verbindungen in Orange-ge
 ### Löschen der Verbindungen
 _Snitch_-Einträge können via Plugin-Schaltfläche _Protokoll leeren_ gefahrlos löschen. Dieser Vorgang hat keinerlei Beeinträchtigungen auf die Funktionsweise des Plugins: Angelegte *Snitch*-Regel zu blockierten Inhalten (Domains bzw. Dateien) bleiben weiterhin bestehen und sind aktiv.
 
-Das Firewall-Plugin verfügt über eine automatische Bereinigung des Datenbestandes, sodass maximal 200 Einträge aufbewahrt werden. Auf diese Weise soll die Datenbank geschont werden. Mithilfe des Plugin-Filters [[snitch_cleanup_items|de Hooks]] kann die Länge des Protokolls benutzerdefiniert justiert werden.
+Das Firewall-Plugin verfügt über eine automatische Bereinigung des Datenbestandes, sodass maximal 200 Einträge aufbewahrt werden. Auf diese Weise soll die Datenbank geschont werden. Mithilfe des Plugin-Filters [[snitch_cleanup_items|en Hooks]] kann die Länge des Protokolls benutzerdefiniert justiert werden.
 
 ***
 
