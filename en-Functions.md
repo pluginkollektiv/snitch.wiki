@@ -32,7 +32,7 @@ Blocks all connections to selected domain
 * _Block this file_
 Blocks all connections from the file
 
-Nach dem Klick auf einen der Links befördert _Snitch_ die Domain bzw. Datei in die interne Blacklist und wendet die aktualisierte Regel bei der nächsten Kommunikation an. Übrigens markiert _Snitch_ alle Verbindungen innerhalb der Liste in Orange, wenn sie den Regeln der Blacklist entsprechen. Blockierte Verbindungen bekommen einen leicht roten Hintergrund zugewiesen.
+After clicking on one of the links, *Snitch* moves the domain or file into the internal blacklist and applies the updated rule to the next communication. By the way, *Snitch* marks all connections within the list in orange if they match the rules of the blacklist. Blocked connections are assigned a slightly red background.
 
 ### Release connections
 Bereits abgewiesene oder erst zum Blockieren markierte Verbindungen in Orange-gefärbten Spalten lassen ihre Aktion invertieren, sprich die Regel aus der Blacklist wieder entfernen. Die Ausführung dieser Aktion findet ebenfalls über einblendbare Links statt. Nach dem Klick wechselt sich die Spaltenmarkierung auf Grün und bedeutet: Verbindungsmuster vom Regelwerk nicht länger erfasst.
