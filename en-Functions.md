@@ -7,7 +7,7 @@ Any connection to the "outside" made via the WordPress interface are collected b
 Internet address that has been called from WordPress.
 
 * **File**  
-Skript-Datei, die den eigentlichen Verbindungsaufbau initiiert hat. Nach dem Doppelpunkt platziert Snitch die betroffene Zeilennummer, um mit der Recherche der Fundstelle starten zu können. Bonus: _Snitch_ versucht, die betroffene Skript-Datei einem Theme oder Plugin zuzuordnen.
+Script file that initiated the actual connection setup. Snitch places the affected line number after the double point to be able to start the search for the reference. Bonus: *Snitch* tries to assign the affected script file to a theme or plugin.
 
 * **State**  
 Aktueller Zustand der Verbindung: _autorisiert_ oder _blockiert_. In der Auswahlbox oberhalb der Liste lassen sich _Snitch_-Einträge nach Zustand gruppieren.
