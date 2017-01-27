@@ -8,22 +8,22 @@ Controls the number of entries to be kept in the *Snitch* log. The daily clearin
 *Type: Integer*
 
 ### snitch_inspect_request_hosts
-Zu blockierende Hosts aus der Nutzer-Blacklist. Werte werden bei der Überprüfung der ausgehenden Verbindungen eingelesen und abgeglichen.
+Hosts to block from the user blacklist. Values are read and matched when checking the outgoing connections.
 
 *Type: Array*
 
 ### snitch_inspect_request_files
-Zu blockierende Dateien aus der Nutzer-Blacklist. Werte werden bei der Überprüfung der ausgehenden Verbindungen eingelesen und abgeglichen.
+Files to block from the user blacklist. The values are read in and checked when the outgoing connections are checked.
 
 *Type: Array*
 
 ### snitch_inspect_request_insert_post
-Aktuell _blockierte_ Verbindung mit ihren Eigenschaften (URL, Status-Code, Host, Datei, Zeile, Quelle, Status=BLOCKED, POST-Daten), die als _Snitch_-Eintrag gespeichert wird.
+Currently *blocked* connection with their properties (URL, status code, host, file, line, source, state=BLOCKED, POST data) which is stored as a *Snitch* entry.
 
 *Type: Array*
 
 ### snitch_log_response_insert_post
-Aktuell _genehmigte_ Verbindung mit ihren Eigenschaften (URL, Status-Code, Ausführungsdauer, Host, Datei, Zeile, Quelle, Status=AUTHORIZED, POST-Daten), die als _Snitch_-Eintrag gespeichert wird.
+Current *assigned* connection with their properties (URL, status code, execution time, host, file, line, source, status=AUTHORIZED, POST data) which is stored as a *Snitch* entry.
 
 *Type: Array*
 
