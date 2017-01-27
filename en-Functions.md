@@ -13,7 +13,7 @@ Script file that has initiated the actual connection setup. Snitch places the af
 Current state of the connection: *authorized* or *blocked*. *Snitch* entries can be grouped by state in the selection box above the list.
 
 * **Code**  
-Status code which was received as a response when the connection was established. Thus the status code *200* means a successful connection. Incorrect connection attempts are signaled by Snitch using the status code _-1_.
+Status code which was received as a response when the connection was established. The status code *200* means a successful connection. Incorrect connection attempts are signaled by Snitch using the status code _-1_.
 
 * **Duration**  
 Execution duration in seconds. Practical value for locating performance bottlenecks.
