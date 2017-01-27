@@ -1,6 +1,6 @@
 Language: [[en|en Functions]], [[de|de Funktionen]]
 
-Jede über die WordPress-Schnittstelle hergestellte Verbindung nach „Außen“ sammelt _Snitch_ in Form einer Tabelle, welche WordPress-Administratoren zugänglich ist. Die Eigenschaften protokollierter Verbindungen teilt das Plugin in sortierbare Spalten auf.
+Any connection to the "outside" made via the WordPress interface are collected by *Snitch* in the form of a table which is accessible to WordPress administrators. The plugin splits the properties of logged connections into sortable columns.
 
 ### Columns with connection data
 * **Destination**  
@@ -19,7 +19,7 @@ Status-Code, der bei aufgebauter Verbindung als Antwort empfangen wurde. So bede
 Ausführungsdauer der Verbindung in Sekunden. Praktischer Wert für die Lokalisierung von Performance-Flaschenhälsen.
 
 * **Time**  
-Zeitpunkt der Protokollierung.
+Time of logging.
 
 * **Data**  
 Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_ diese Werte zwischen und stellt sie per Klick auf die Schaltfläche dar.
@@ -28,9 +28,9 @@ Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_
 Spalten _Ziel-URL_ und _Herkunftsdatei_ verfügen jeweils über einen Mouseover-Link zum Blockieren der zukünftigen Verbindungen nach Muster:
 
 * _Block this host_
-Blockiert alle Verbindungen zu ausgewählter Domain
+Blocks all connections to selected domain
 * _Block this file_
-Blockiert alle Verbindungen aus der Datei
+Blocks all connections from the file
 
 Nach dem Klick auf einen der Links befördert _Snitch_ die Domain bzw. Datei in die interne Blacklist und wendet die aktualisierte Regel bei der nächsten Kommunikation an. Übrigens markiert _Snitch_ alle Verbindungen innerhalb der Liste in Orange, wenn sie den Regeln der Blacklist entsprechen. Blockierte Verbindungen bekommen einen leicht roten Hintergrund zugewiesen.
 
