@@ -10,22 +10,22 @@ Internet address that has been called from WordPress.
 Script file that has initiated the actual connection setup. Snitch places the affected line number after the double point to be able to start the search for the reference. Bonus: *Snitch* tries to assign the affected script file to a theme or plugin.
 
 * **State**  
-Aktueller Zustand der Verbindung: _autorisiert_ oder _blockiert_. In der Auswahlbox oberhalb der Liste lassen sich _Snitch_-Einträge nach Zustand gruppieren.
+Current state of the connection: *authorized* or *blocked*. *Snitch* entries can be grouped by state in the selection box above the list.
 
 * **Code**  
-Status-Code, der bei aufgebauter Verbindung als Antwort empfangen wurde. So bedeutet der Status-Code _200_ einen erfolgreichen Verbindungsaufbau. Fehlerhafte Verbindungsversuche signalisiert Snitch mithilfe des Status-Codes _-1_.
+Status code which was received as a response when the connection was established. Thus the status code *200* means a successful connection. Incorrect connection attempts are signaled by Snitch using the status code _-1_.
 
 * **Duration**  
-Ausführungsdauer der Verbindung in Sekunden. Praktischer Wert für die Lokalisierung von Performance-Flaschenhälsen.
+Execution duration in seconds. Practical value for locating performance bottlenecks.
 
 * **Time**  
 Time of logging.
 
 * **Data**  
-Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_ diese Werte zwischen und stellt sie per Klick auf die Schaltfläche dar.
+If an outgoing connection is provided with POST variables, *Snitch* buffers these values and displays them by clicking on the button.
 
 ### Block connections
-Spalten _Ziel-URL_ und _Herkunftsdatei_ verfügen jeweils über einen Mouseover-Link zum Blockieren der zukünftigen Verbindungen nach Muster:
+The *Destination* and *File* columns have a mouseover link to block future connections by pattern:
 
 * _Block this host_
 Blocks all connections to selected domain
