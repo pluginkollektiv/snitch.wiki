@@ -3,7 +3,7 @@ Language: [[en|en Hooks]], [[de|de Hooks]]
 Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Snitch_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
 
 ### snitch_cleanup_items
-Steuerung der Anzahl an Einträgen, die im _Snitch_-Protokoll aufbewahrt werden sollen. Täglicher Aufräumprozess berücksichtigt diese Zahl beim Löschen von Altdaten.
+Steuerung der Anzahl an Einträgen, die im _Snitch_-Protokoll aufbewahrt werden sollen. Der tägliche Aufräumprozess berücksichtigt diese Zahl beim Löschen von Altdaten.
 
 *Typ: Integer*
 
