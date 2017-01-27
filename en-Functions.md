@@ -27,9 +27,9 @@ Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_
 ### Blockieren der Verbindungen
 Spalten _Ziel-URL_ und _Herkunftsdatei_ verfügen jeweils über einen Mouseover-Link zum Blockieren der zukünftigen Verbindungen nach Muster:
 
-* _Zugriffe auf diese Domain blockieren_  
+* _Block this host_  
 Blockiert alle Verbindungen zu ausgewählter Domain
-* _Zugriffe aus dieser Datei blockieren_  
+* _Block this file_  
 Blockiert alle Verbindungen aus der Datei
 
 Nach dem Klick auf einen der Links befördert _Snitch_ die Domain bzw. Datei in die interne Blacklist und wendet die aktualisierte Regel bei der nächsten Kommunikation an. Übrigens markiert _Snitch_ alle Verbindungen innerhalb der Liste in Orange, wenn sie den Regeln der Blacklist entsprechen. Blockierte Verbindungen bekommen einen leicht roten Hintergrund zugewiesen.
