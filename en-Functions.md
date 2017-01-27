@@ -3,25 +3,25 @@ Language: [[en|en Functions]], [[de|de Funktionen]]
 Jede über die WordPress-Schnittstelle hergestellte Verbindung nach „Außen“ sammelt _Snitch_ in Form einer Tabelle, welche WordPress-Administratoren zugänglich ist. Die Eigenschaften protokollierter Verbindungen teilt das Plugin in sortierbare Spalten auf.
 
 ### Columns with connection data
-* **Destination** 
+* **Destination**  
 Internet address that has been called from WordPress.
 
-* **File** 
+* **File**  
 Skript-Datei, die den eigentlichen Verbindungsaufbau initiiert hat. Nach dem Doppelpunkt platziert Snitch die betroffene Zeilennummer, um mit der Recherche der Fundstelle starten zu können. Bonus: _Snitch_ versucht, die betroffene Skript-Datei einem Theme oder Plugin zuzuordnen.
 
-* **State** 
+* **State**  
 Aktueller Zustand der Verbindung: _autorisiert_ oder _blockiert_. In der Auswahlbox oberhalb der Liste lassen sich _Snitch_-Einträge nach Zustand gruppieren.
 
-* **Code** 
+* **Code**  
 Status-Code, der bei aufgebauter Verbindung als Antwort empfangen wurde. So bedeutet der Status-Code _200_ einen erfolgreichen Verbindungsaufbau. Fehlerhafte Verbindungsversuche signalisiert Snitch mithilfe des Status-Codes _-1_.
 
-* **Duration** 
+* **Duration**  
 Ausführungsdauer der Verbindung in Sekunden. Praktischer Wert für die Lokalisierung von Performance-Flaschenhälsen.
 
-* **Time** 
+* **Time**  
 Zeitpunkt der Protokollierung.
 
-* **Data** 
+* **Data**  
 Wurde eine ausgehende Verbindung mit POST-Variablen versehen, speichert _Snitch_ diese Werte zwischen und stellt sie per Klick auf die Schaltfläche dar.
 
 ### Block connections
