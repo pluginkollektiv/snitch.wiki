@@ -38,9 +38,9 @@ After clicking on one of the links, *Snitch* moves the domain or file into the i
 Already rejected or connections that are only marked for blocking in orange-colored columns let their action invert, ie remove the rule from the blacklist again. The execution of this action also takes place via fadeable links. After the click, the column marker changes to green and means: Connection patterns are no longer recorded by the rules.
 
 ### Delete connections
-_Snitch_-Einträge können via Plugin-Schaltfläche _Protokoll leeren_ gefahrlos löschen. Dieser Vorgang hat keinerlei Beeinträchtigungen auf die Funktionsweise des Plugins: Angelegte *Snitch*-Regel zu blockierten Inhalten (Domains bzw. Dateien) bleiben weiterhin bestehen und sind aktiv.
+*Snitch* entries can be safely deleted via the plugin button *Empty Protocol*. This process has no effect on the functionality of the plugin: Created *Snitch* rules to blocked content (domains or files) remain and are active.
 
-Das Firewall-Plugin verfügt über eine automatische Bereinigung des Datenbestandes, sodass maximal 200 Einträge aufbewahrt werden. Auf diese Weise soll die Datenbank geschont werden. Mithilfe des Plugin-Filters [[snitch_cleanup_items|en Hooks]] kann die Länge des Protokolls benutzerdefiniert justiert werden.
+The firewall plugin has an automatic cleanup of the data stock, so that a maximum of 200 entries are kept. In this way the database should be spared. The length of the log can be customized using the plugin filter [[snitch_cleanup_items|en Hooks]].
 
 ***
 
